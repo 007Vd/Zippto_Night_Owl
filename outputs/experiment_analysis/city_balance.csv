@@ -1,0 +1,9 @@
+experiment_group,city,assigned_users,pct_of_group
+control,Bengaluru,7119,34.06
+free_delivery,Bengaluru,7255,34.39
+control,Gurugram,3798,18.17
+free_delivery,Gurugram,3729,17.67
+control,Hyderabad,3731,17.85
+free_delivery,Hyderabad,3727,17.67
+control,Mumbai,6254,29.92
+free_delivery,Mumbai,6387,30.27

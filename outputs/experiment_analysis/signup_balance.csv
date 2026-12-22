@@ -1,0 +1,3 @@
+experiment_group,assigned_users,earliest_signup_date,latest_signup_date,avg_days_since_signup,median_days_since_signup,signup_after_assignment_count
+control,20902,2025-06-30,2026-08-03,256.57,257.0,0.0
+free_delivery,21098,2025-06-30,2026-08-03,253.62,254.0,0.0

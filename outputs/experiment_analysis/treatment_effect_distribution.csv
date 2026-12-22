@@ -1,0 +1,3 @@
+experiment_group,assigned_users,users_with_zero_night_orders,zero_order_user_pct,users_with_at_least_one_night_order,total_night_orders,mean_night_orders_per_user,median_night_orders_per_user,std_night_orders_per_user
+control,20902,16476,78.82499282365323,4426,13589,0.6501291742416994,0.0,1.4578654724839815
+free_delivery,21098,16556,78.47189307043323,4542,15754,0.74670584889563,0.0,1.6345849170928042

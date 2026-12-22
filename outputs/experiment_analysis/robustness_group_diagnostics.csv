@@ -1,0 +1,3 @@
+experiment_group,assigned_customers,customers_with_night_orders,total_night_orders,mean_night_orders_per_customer,mean_cm_per_customer,median_cm_per_customer,min_cm_per_customer,max_cm_per_customer
+control,20902,4426,13589,0.6501291742416994,-7.262041145264219,0.0,-530.5986501498502,493.4417001344717
+free_delivery,21098,4542,15754,0.74670584889563,-26.68982212445195,0.0,-825.5135944457103,425.7519343098005

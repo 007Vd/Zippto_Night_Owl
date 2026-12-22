@@ -1,0 +1,5 @@
+estimator,control_cm_per_assigned_user,treatment_cm_per_assigned_user,incremental_cm_per_assigned_user
+Mean (primary),-7.262041145264219,-26.689822124451947,-19.427780979187727
+Median,0.0,0.0,0.0
+1% winsorized mean,-7.178865898152098,-26.263382081701085,-19.08451618354899
+5% winsorized mean,-6.378191354743498,-22.909049907573866,-16.530858552830367

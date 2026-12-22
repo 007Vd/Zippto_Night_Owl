@@ -1,0 +1,24 @@
+
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Project datasets and generated analysis
+data/
+
+# DuckDB databases
+*.duckdb
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log

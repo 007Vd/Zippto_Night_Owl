@@ -1,0 +1,8 @@
+metric,count
+Raw order rows,340249
+Duplicate order rows removed,3702
+Unique order IDs,336547
+Test orders excluded,900
+Refund transactions preserved,10005
+Delivered business orders,316981
+UTC timestamps,102224
